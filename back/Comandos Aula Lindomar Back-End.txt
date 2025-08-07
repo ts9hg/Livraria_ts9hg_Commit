@@ -1,0 +1,51 @@
+- CRIAR UM AMBIENTE VIRTUAL NO VSCODE
+md back                           : Cria pasta
+cd back                            : Entra na pasta
+py -m venv env                : Cria um Ambiente Virtual chamado "Env" no VSCode
+.\env\Scripts\activate        : Ativa o Ambiente Virtual
+pip list                               : Lista os pacotes instalados
+
+DJANGO-REST-FRAMEWORK: https://www.django-rest-framework.org/
+
+Instalar o Django:
+pip install djangorestframework             
+
+Criar projeto:
+django-admin startproject livraria .          
+
+Criar API:
+django-admin startapp api
+
+Mostrar a versão:
+pip freeze
+
+Criar um Arquivo.txt que mostra as versões requeridas para rodar a venv:
+pip freeze > requirements.txt
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Comando para alterar a Política de Segurança do Power Shell:
+Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+Set-ExecutionPolicy Unrestricted -Scope CurrentUser
+
+Comando para verificar se a Política de Segurança está em vigor:
+Get-ExecutionPolicy -List
+
+Para instalar o GIT:
+https://git-scm.com/downloads
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Comandos do git
+git
+
+git init = Utilizado para iniciar o GitHub dentro do seu CMD/ prompt de comando
+
+git add * = Utilizado para adicionar todos os arquivos que tem na sua pasta no Git 
+
+git commit -m "Primeiro commit" = Utilizado para criar o commit onde ficara todos os seus arquivos
+
+git remote add origin link.git   // link do seu GitHub = Utilizado para selecionar o local onde eles vão ser enviados através do seu link do GitHub que é disponibilizado quando você cria seu repositório nele
+
+git push -u origin master = Utilizado para pegar todos os arquivos que você escolheu e puxar eles para o repositório
+
+git clone --branch master --single-branch
+
+git push = caso já tenha dado commit antes
